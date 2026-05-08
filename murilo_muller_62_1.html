@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio de Desenvolvedor</title>
+</head>
+
+<body> <!-- body: Define o corpo do documento HTML -->
+    
+    <header id="topo"> <!-- header: Cria um cabeçalho para um artigo-->
+
+        <h1>Portifólio de Desenvolvedor</h1> <!-- h1: Define um título de nível 1 para o documento -->
+        <p>Murilo dos Santos Muller 62 1</p> <!-- p: Define um parágrafo -->
+        <p>Olá! Seja bem-vindo(a) à minha página de recuperação</p>
+    
+    </header>
+
+    <section> <!-- section: Define uma seção em um documento -->
+        
+        <h2>Sobre mim</h2> <!-- h2: Define um título de nível 2 para a seção -->
+        <p>Meu nome é Murilo dos Santos Muller, tenho 17 anos, sou um aluno do ensino médio cursando Técnico em Informática Integrado, com interesse em tecnologia e desenvolvimento de sistemas. Tenho conhecimentos em <strong>HTML</strong>, <strong>CSS</strong> e <strong><em>JavaScript</em></strong>, além de noções de <strong>programação</strong> e <strong>manutenção de microcomputadores</strong>. Também desenvolvo habilidades em trabalho em equipe, organização e resolução de problemas, buscando sempre aprender novas tecnologias e aprimorar meus conhecimentos na área da informática.</p> <!-- strong: Define um texto importante em um documento, geralmente em negrito--> <!-- em: Define um texto em itálico -->
+    
+    </section>
+
+    <main> <!-- main: Define o conteúdo principal do documento -->
+        
+        <h2>Formulário de Contato</h2>
+        
+        <fieldset> <!-- fieldset: Agrupa elementos relacionados em um formulário -->
+
+            <legend>Informações de Contato</legend> <!-- legend: Define uma legenda para um elemento fieldset -->
+    
+            <form> <!-- form: Define um formulário para coletar dados do usuário -->
+
+                    <label for="nome">Nome:</label><br> <!-- label: Define um rótulo para um elemento de formulário --> <!-- for: Especifica a qual elemento o rótulo está associado --> <!-- br: Define uma quebra de linha -->
+                    <input type="text" id="nome" name="nome" required> <!-- input: Define um campo de entrada para o usuário --> <!-- type: Especifica o tipo de campo de entrada --> <!-- id: Define um identificador único para o elemento --> <!-- name: Especifica o nome do elemento, usado para enviar os dados do formulário --> <!-- required: Indica que o campo é obrigatório para envio do formulário -->
+                    
+                    <br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <br><br>
+                    
+                    <label for="mensagem">Mensagem:</label><br>
+                    <textarea id="mensagem" name="mensagem" rows="4" cols="50" required></textarea> <!-- textarea: Define uma área de texto multilinha para entrada do usuário --> <!-- rows: Especifica o número de linhas visíveis na área de texto --> <!-- cols: Especifica o número de colunas visíveis na área de texto -->
+        
+                </fieldset>
+            
+                    <br><br>
+        
+                <fieldset>
+
+                    <legend>Área de Interesse</legend> 
+                    
+                    <input type="radio" id="frontend" name="area" value="Front-end" required> <!-- value: Específica o valor do botão de opção -->
+                    <label for="frontend">Front-end</label><br>
+                    
+                    <input type="radio" id="backend" name="area" value="Back-end" required>
+                    <label for="backend">Back-end</label><br>
+                    
+                    <input type="radio" id="fullstack" name="area" value="Full-stack" required>
+                    <label for="fullstack">Full-stack</label><br>
+
+                </fieldset>
+
+                    <br><br>
+                
+                <fieldset>
+                
+                    <legend>Habilidades</legend> <!-- legend: Define uma legenda para um elemento fieldset -->
+
+                    <input type="checkbox" id="html" name="habilidades" value="HTML">
+                    <label for="html">HTML</label><br>
+
+                    <input type="checkbox" id="c" name="habilidades" value="C">
+                    <label for="c">C</label><br>
+
+                    <input type="checkbox" id="git" name="habilidades" value="Git">
+                    <label for="git">Git</label><br>
+
+                    <input type="checkbox" id="redes" name="habilidades" value="Redes">
+                    <label for="redes">Redes</label><br>
+
+                    <br><br>
+               
+                </fieldset>
+
+                    <br><br>
+
+                    <input type="submit" value="Enviar"> <!-- input: Define um botão de envio para o formulário -->
+
+        </form>
+
+    </main>
+
+                    <br><br>
+
+    <footer> <!-- footer: Define o rodapé do documento -->
+
+        <a href="https://github.com/usuarioficticio">Repositório GitHub</a> <!-- a: Define um hiperlink --> <!-- href: Especifica o destino do link -->
+        <p>&copy; 2026 Murilo dos Santos Muller.</p>
+    
+    </footer>
+    
+</body>
+</html>
